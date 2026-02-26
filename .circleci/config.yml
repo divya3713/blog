@@ -35,7 +35,7 @@ jobs:
     steps:
       - add_ssh_keys:
           fingerprints:
-            - "SHA256:9ajH+lqwmRGo1IWNb2wwtf2IDAByxh1TxNjmmINm6DM"
+            - "SHA256:Pxap15msYcdGz39CKlBX98Q6wzyGyAWer57efesz68U"
       - run:
           name: Deploy to EC2
           command: |
